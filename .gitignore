@@ -1,0 +1,14 @@
+.build/
+xtool/
+Riff-source.zip
+.swiftpm/
+.bsp/
+.sourcekit-lsp/
+*.xip
+*.ipa
+*.app/
+*.p8
+*.p12
+*.mobileprovision
+*.xcodeproj/
+.DS_Store

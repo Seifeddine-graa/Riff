@@ -1,0 +1,5 @@
+version: 1
+bundleID: com.seifo.riff.a29e10
+product: Riff
+infoPath: Info.plist
+iconPath: Riff.png
